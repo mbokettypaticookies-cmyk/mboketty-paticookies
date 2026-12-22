@@ -609,3 +609,33 @@ body {
   font-family: 'LPMQ Isep Misbah';
   src: url('LPMQ%20Isep%20Misbah.html.ttf') format('truetype');
 }
+/* TAMBAHAN REVISI TAMPILAN MEPC */
+.logo-box-rect { max-width: 440px; width: 92%; margin: 0 auto; padding: 14px 20px; border-radius: 18px; border: 3px solid #d4af37; background: #fce7f3; box-shadow: 0 8px 22px rgba(212,175,55,0.25); display: flex; align-items: center; justify-content: center; }
+.logo-box-rect img { width: 100%; height: auto; max-height: 125px; object-fit: contain; display: block; }
+.sub-btn { padding: 7px 15px; border-radius: 999px; border: 2px solid transparent; font-weight: 700; }
+.sub-btn[data-flavor="all"] { background: #e0e7ff; color: #1e3a8a; border-color: #93c5fd; }
+.sub-btn[data-flavor="all"].active { background: #1d4ed8; color: #fff; }
+.sub-btn[data-flavor="coklat"] { background: #efebe9; color: #4e342e; border-color: #bcaaa4; }
+.sub-btn[data-flavor="coklat"].active { background: #5d4037; color: #fff; }
+.sub-btn[data-flavor="keju"] { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
+.sub-btn[data-flavor="keju"].active { background: #d97706; color: #fff; }
+.sub-btn[data-flavor="klasik"] { background: #dcfce7; color: #166534; border-color: #86efac; }
+.sub-btn[data-flavor="klasik"].active { background: #15803d; color: #fff; }
+.price-link-wa { display: block; font-size: 0.88rem; font-weight: 800; color: #be185d; background: #fdf2f8; padding: 7px 10px; border-radius: 8px; text-align: center; border: 1.5px dashed #db2777; text-decoration: none; }
+.img-modal { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.82); z-index: 9999; align-items: center; justify-content: center; padding: 16px; }
+.img-modal.open { display: flex; }
+.img-modal-box { background: #fff; border-radius: 20px; max-width: 440px; width: 100%; padding: 18px; text-align: center; border: 3px solid #d4af37; position: relative; }
+.img-modal-box img { width: 100%; max-height: 330px; object-fit: cover; border-radius: 14px; margin-bottom: 12px; }
+.img-modal-close { position: absolute; top: -12px; right: -12px; width: 34px; height: 34px; border-radius: 50%; background: #db2777; color: #fff; font-weight: 800; border: 2px solid #fff; cursor: pointer; }
+.mepc-closing-wrap { max-width: 960px; margin: 38px auto 32px; padding: 0 16px; }
+.mepc-closing-card { background: #064e3b; border: 3px solid #d4af37; border-radius: 18px; padding: 28px 20px; text-align: center; color: #fff; }
+.closing-kicker { font-size: 0.78rem; font-weight: 800; letter-spacing: 1.5px; color: #fde047; margin-bottom: 6px; }
+.closing-title { font-size: 1.25rem; font-weight: 800; margin-bottom: 4px; }
+.closing-sub { font-size: 0.9rem; font-style: italic; color: #d1fae5; margin-bottom: 16px; }
+.closing-ha-badge { width: 86px; height: 86px; margin: 0 auto 18px; border-radius: 50%; background: #fff; border: 3px solid #d4af37; padding: 6px; display: flex; align-items: center; justify-content: center; }
+.closing-ha-badge img { width: 100%; height: 100%; object-fit: contain; border-radius: 50%; }
+.closing-arabic-box { background: #fff; color: #1f2937; border-radius: 14px; padding: 18px 20px; max-width: 680px; margin: 0 auto 18px; }
+.closing-arabic-text { font-family: 'LPMQ Isep Misbah', 'Noto Naskh Arabic', serif; font-size: 1.75rem; font-weight: 700; color: #111827; margin-bottom: 8px; direction: rtl; }
+.closing-arabic-trans { font-size: 0.86rem; font-style: italic; color: #374151; }
+.closing-quote-box { border: 1.5px solid #d4af37; border-radius: 12px; padding: 16px 18px; max-width: 680px; margin: 0 auto; background: rgba(0,0,0,0.14); }
+.closing-quote-box p { font-size: 0.88rem; font-style: italic; color: #f8fafc; margin-bottom: 10px; }
