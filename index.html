@@ -164,7 +164,18 @@
       </div>
     </div>
   </footer>
-
+  <script>
+    (function(){
+      var s = "/";
+      var waMain = "https:" + s + s + "wa.me" + s + "6282136673773?text=" + encodeURIComponent("Halo Mbok Etty PATI COOKIES, saya ingin pesan kue.");
+      var waAdmin = "https:" + s + s + "wa.me" + s + "62811304851?text=" + encodeURIComponent("Halo Admin Mbok Etty PATI COOKIES.");
+      var mapsUrl = "https:" + s + s + "maps.app.goo.gl" + s + "ejvzwo9HcNH4m2cA9";
+      document.querySelectorAll("a.btn-wa, #wa-layanan-pill").forEach(function(el){ el.href = waMain; });
+      document.querySelectorAll("a.btn-blue").forEach(function(el){ el.href = mapsUrl; });
+      var adm = document.getElementById("wa-admin-pill");
+      if (adm) adm.href = waAdmin;
+    })();
+  </script>
   <script src="data-produk.js"></script>
   <script src="app.js"></script>
 </body>
