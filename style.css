@@ -604,3 +604,8 @@ body {
   .photo-circle-frame { width: 155px; height: 155px; }
   .search-box { width: 100%; }
 }
+
+@font-face {
+  font-family: 'LPMQ Isep Misbah';
+  src: url('LPMQ%20Isep%20Misbah.html.ttf') format('truetype');
+}
